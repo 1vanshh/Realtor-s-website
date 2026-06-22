@@ -4,14 +4,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const CONTACT = {
     name: "Шамаева Наталья",
     title: "Риэлтор",
-    phoneRaw: "+79000000000",
-    phoneDisplay: "+7 900 000-00-00",
-    email: "hello@natalya-shamaeva.ru",
+    phoneRaw: "+79204091422",
+    phoneDisplay: "+7 920 409-14-22",
+    email: "schamaeva.nat@yandex.ru",
     telegram: "https://t.me/natalya_shamaeva",
-    whatsapp: "https://wa.me/79000000000",
     max: "https://max.ru/natalya_shamaeva",
-    vk: "https://vk.com/natalya.shamaeva",
-    note: "Риэлтор. Сопровождение сделок, продажа домов, квартир и участков, юридическая проверка, ипотека.",
+    vk: "https://vk.com/shamaevanatalia",
+    note: "Я сопровождаю сделки с недвижимостью: дома, квартиры, участки, вторичка и новостройки. Помогаю с юридической проверкой и ипотекой.",
   };
 
   const header = document.querySelector("[data-header]");
@@ -264,7 +263,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const body = encodeURIComponent(`Имя: ${name}\nКонтакт: ${contact}\n\nСообщение:\n${message}`);
 
     if (formStatus) {
-      formStatus.textContent = "Откроется почтовый клиент с готовым письмом. Если он не открылся, напишите в любой мессенджер выше.";
+      formStatus.textContent = "Откроется почтовый клиент с готовым письмом. Если он не открылся, напишите в любой мессенджер выше — я отвечу там.";
     }
 
     window.location.href = `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
