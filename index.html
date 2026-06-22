@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Шамаева Наталья, риэлтор с опытом 15+ лет. Сопровождение сделок, продажа домов, квартир и участков, юридическая проверка, новостройки и ипотека."
+    />
+    <meta name="theme-color" content="#f7f3ed" />
+    <title>Шамаева Наталья | Риэлтор с опытом 15+ лет</title>
+    <link rel="preload" href="assets/natalya-shamaeva.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="m13 6 6 6-6 6" />
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c1 .3 1.9.6 2.9.7A2 2 0 0 1 22 16.9Z" />
+      </symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24">
+        <path d="M12 3v12" />
+        <path d="m7 10 5 5 5-5" />
+        <path d="M5 21h14" />
+      </symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24">
+        <path d="M21 12a8 8 0 0 1-8 8H7l-4 3 1.5-5A8 8 0 1 1 21 12Z" />
+      </symbol>
+      <symbol id="icon-home" viewBox="0 0 24 24">
+        <path d="m3 11 9-8 9 8" />
+        <path d="M5 10v10h14V10" />
+        <path d="M9 20v-6h6v6" />
+      </symbol>
+      <symbol id="icon-building" viewBox="0 0 24 24">
+        <path d="M4 21h16" />
+        <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+        <path d="M9 7h1" />
+        <path d="M14 7h1" />
+        <path d="M9 11h1" />
+        <path d="M14 11h1" />
+        <path d="M10 21v-5h4v5" />
+      </symbol>
+      <symbol id="icon-map" viewBox="0 0 24 24">
+        <path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Z" />
+        <path d="M9 3v15" />
+        <path d="M15 6v15" />
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+        <path d="m9 12 2 2 4-5" />
+      </symbol>
+      <symbol id="icon-bank" viewBox="0 0 24 24">
+        <path d="m3 9 9-6 9 6" />
+        <path d="M5 10h14" />
+        <path d="M6 10v8" />
+        <path d="M10 10v8" />
+        <path d="M14 10v8" />
+        <path d="M18 10v8" />
+        <path d="M4 21h16" />
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7Z" />
+        <path d="M14 2v5h5" />
+        <path d="M9 13h6" />
+        <path d="M9 17h4" />
+      </symbol>
+      <symbol id="icon-key" viewBox="0 0 24 24">
+        <path d="M21 2 11.5 11.5" />
+        <path d="m15 5 4 4" />
+        <path d="M7 14a5 5 0 1 0 3.5 1.5" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m20 6-11 11-5-5" />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="M4 4h16v16H4Z" />
+        <path d="m4 7 8 6 8-6" />
+      </symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24">
+        <path d="m22 2-7 20-4-9-9-4Z" />
+        <path d="M22 2 11 13" />
+      </symbol>
+      <symbol id="icon-chevron-left" viewBox="0 0 24 24">
+        <path d="m15 18-6-6 6-6" />
+      </symbol>
+      <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+        <path d="m9 18 6-6-6-6" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="#hero" aria-label="Шамаева Наталья, вернуться к началу">
+          <img class="brand__photo" src="assets/natalya-shamaeva.jpg" alt="Шамаева Наталья" />
+          <span class="brand__text">
+            <span class="brand__name">Шамаева Наталья</span>
+            <span class="brand__role">риэлтор, 15+ лет опыта</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+          <a href="#benefits">Преимущества</a>
+          <a href="#services">Услуги</a>
+          <a href="#about">Обо мне</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#process">Процесс</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacts">Контакты</a>
+          <a class="primary-nav__cta" href="#contacts">Связаться</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__phone" href="tel:+79000000000" aria-label="Позвонить Наталье Шамаевой">
+            <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+            <span>Позвонить</span>
+          </a>
+          <a class="button button--small" href="#contacts">Связаться</a>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="primary-nav" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__content reveal">
+            <p class="eyebrow">Недвижимость без лишних рисков</p>
+            <h1 id="hero-title">Спокойная покупка и продажа недвижимости с экспертом на вашей стороне</h1>
+            <p class="hero__lead">
+              Шамаева Наталья сопровождает сделки с домами, квартирами, участками, вторичкой и новостройками.
+              Проверяет документы, ведёт переговоры и помогает пройти путь от первого звонка до передачи ключей.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="#contacts">
+                Получить консультацию
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+              </a>
+              <a class="button button--secondary" href="#" download="natalya-shamaeva.vcf" data-vcard>
+                <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>
+                Сохранить контакт
+              </a>
+            </div>
+            <ul class="hero__facts" aria-label="Ключевые показатели">
+              <li><strong>15+</strong><span>лет на рынке</span></li>
+              <li><strong>120+</strong><span>сделок</span></li>
+              <li><strong>24/7</strong><span>связь на этапах сделки</span></li>
+            </ul>
+          </div>
+
+          <figure class="hero__visual reveal" aria-label="Портрет Натальи Шамаевой">
+            <img src="assets/natalya-shamaeva.jpg" alt="Наталья Шамаева за рабочим столом" />
+            <figcaption>
+              <span>Персональное сопровождение</span>
+              <strong>от подбора до регистрации права</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Почему обращаются</p>
+            <h2 id="benefits-title">Сильные стороны, которые важны в сделке</h2>
+            <p>
+              Недвижимость требует не только поиска объекта, но и точной проверки, переговоров и контроля документов.
+              Наталья берёт эти задачи на себя и держит клиента в понятной картине происходящего.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-grid--three">
+            <article class="info-card reveal">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-shield"></use></svg></span>
+              <h3>Юридическая чистота</h3>
+              <p>Проверка документов, истории объекта, условий договора и рисков до выхода на сделку.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-message"></use></svg></span>
+              <h3>Понятная коммуникация</h3>
+              <p>Объяснение каждого этапа простым языком: что делаем, зачем это нужно и какие сроки впереди.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-bank"></use></svg></span>
+              <h3>Ипотечный маршрут</h3>
+              <p>Помощь с подбором программы, подготовкой заявки и согласованием условий с банком.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg></span>
+              <h3>Контроль деталей</h3>
+              <p>Сверка сроков, оплат, справок, регистрационных действий и передачи объекта.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-home"></use></svg></span>
+              <h3>Опыт с разными объектами</h3>
+              <p>Дома, квартиры, земельные участки, вторичный рынок и новостройки в одном сопровождении.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-key"></use></svg></span>
+              <h3>Результат без суеты</h3>
+              <p>Вы получаете ясный план, защиту интересов и уверенность в каждом подписанном документе.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Услуги</p>
+            <h2 id="services-title">Что можно доверить Наталье</h2>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card reveal">
+              <span class="service-card__number">01</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-file"></use></svg>
+              <h3>Сопровождение сделки</h3>
+              <p>План действий, проверка документов, согласование условий, сопровождение в МФЦ, банке и у нотариуса.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-card__number">02</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-home"></use></svg>
+              <h3>Продажа домов</h3>
+              <p>Подготовка объекта к продаже, оценка, презентация, переговоры и выход на безопасную сделку.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-card__number">03</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-building"></use></svg>
+              <h3>Продажа квартир</h3>
+              <p>Вторичка и новостройки: позиционирование объекта, показы, проверка покупателя и закрытие сделки.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-card__number">04</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-map"></use></svg>
+              <h3>Продажа участков</h3>
+              <p>Работа с землёй, назначением, границами, документами и особенностями передачи участка.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-card__number">05</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+              <h3>Юридическая помощь</h3>
+              <p>Проверка правоустанавливающих документов, ограничений, доверенностей и условий договора.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-card__number">06</span>
+              <svg class="icon service-card__icon" aria-hidden="true"><use href="#icon-bank"></use></svg>
+              <h3>Ипотечное сопровождение</h3>
+              <p>Помощь с одобрением ипотеки, подбором условий, коммуникацией с банком и подготовкой пакета документов.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about__grid">
+          <div class="about__content reveal">
+            <p class="eyebrow">Обо мне</p>
+            <h2 id="about-title">Экспертное сопровождение, в котором клиент понимает каждый шаг</h2>
+            <p>
+              Я помогаю людям покупать и продавать недвижимость так, чтобы сделка была прозрачной, документы были
+              проверены, а решения принимались спокойно. В работе соединяю опыт, внимательность к деталям и честную
+              коммуникацию: заранее проговариваю риски, сроки и возможные варианты действий.
+            </p>
+            <p>
+              Моя задача не просто найти покупателя или объект, а довести клиента до результата: безопасной сделки,
+              понятных условий и уверенности, что всё оформлено правильно.
+            </p>
+          </div>
+
+          <div class="about__facts reveal" aria-label="Факты о работе">
+            <div class="fact-row">
+              <strong>120+</strong>
+              <span>успешно проведённых сделок</span>
+            </div>
+            <div class="fact-row">
+              <strong>15+</strong>
+              <span>лет практики на рынке недвижимости</span>
+            </div>
+            <div class="fact-row">
+              <strong>100+</strong>
+              <span>клиентов, которые рекомендуют Наталью знакомым</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="reviews__top reveal">
+            <div class="section-head section-head--compact">
+              <p class="eyebrow">Отзывы</p>
+              <h2 id="reviews-title">Что говорят клиенты после сделки</h2>
+            </div>
+            <div class="slider-controls" aria-label="Управление отзывами">
+              <button class="icon-button" type="button" data-review-prev aria-label="Предыдущий отзыв">
+                <svg class="icon" aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+              </button>
+              <button class="icon-button" type="button" data-review-next aria-label="Следующий отзыв">
+                <svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="reviews__viewport reveal" data-reviews-viewport tabindex="0" aria-label="Лента отзывов">
+            <div class="reviews__track" data-reviews-track>
+              <article class="review-card">
+                <div class="review-card__head">
+                  <span class="avatar">ЕЖ</span>
+                  <div>
+                    <h3>Екатерина Ж.</h3>
+                    <p>13 февраля</p>
+                  </div>
+                </div>
+                <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                <p>
+                  Хочу выразить огромную благодарность Наталье Шамаевой за профессионализм и внимательное отношение!
+                  С самого начала сотрудничества Наталья проявила себя как компетентный специалист, который знает своё
+                  дело. Умело консультировала и поддерживала на всех этапах сделки. Благодаря её профессионализму
+                  процесс продажи и покупки прошёл гладко и без лишних нервов.
+                </p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-card__head">
+                  <span class="avatar">Ю</span>
+                  <div>
+                    <h3>Юлия</h3>
+                    <p>29 января</p>
+                  </div>
+                </div>
+                <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                <p>
+                  Покупали дом, риелтор Наталья Шамаева помогла с оформлением ипотеки, хотя там была не самая простая
+                  задача. Отвечала на все вопросы по дому и по процессу сделки. Нам не пришлось делать практически
+                  ничего, что касается подготовки к сделке. Остались очень довольны.
+                </p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-card__head">
+                  <span class="avatar">О</span>
+                  <div>
+                    <h3>Ольга</h3>
+                    <p>30 октября 2025</p>
+                  </div>
+                </div>
+                <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                <p>
+                  Хочу сказать огромное спасибо Наталье Шамаевой за помощь в проведении сделки по продаже участка.
+                  Наташа профессионал своего дела, замечательный и отзывчивый человек. Всё прошло быстро и грамотно,
+                  остались довольны и покупатели, и продавец. В будущем буду обращаться только к Наталье.
+                </p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-card__head">
+                  <span class="avatar">ДК</span>
+                  <div>
+                    <h3>Дарина К.</h3>
+                    <p>31 марта</p>
+                  </div>
+                </div>
+                <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                <p>
+                  Мы с мужем хотим выразить огромную благодарность Шамаевой Наталье. Наталья профессионал своего дела!
+                  Объясняет всё на доступном, понятном языке, всё время была на связи. Благодаря ей у нас появился свой
+                  дом, наша мечта.
+                </p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-card__head">
+                  <span class="avatar">С</span>
+                  <div>
+                    <h3>Светлана</h3>
+                    <p>17 января 2025</p>
+                  </div>
+                </div>
+                <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                <p>
+                  Хочу сказать много слов благодарности Наталье Шамаевой. Сделка по продаже прошла быстро, несмотря на
+                  все препятствия. Наталья энергична, пунктуальна, хваткая, настойчивая, с высоким уровнем
+                  профессионализма в вопросах документации. Консультировала по ходу процесса. Спасибо большое за работу!
+                </p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-card__head">
+                  <span class="avatar">ДХ</span>
+                  <div>
+                    <h3>Дарья Х.</h3>
+                    <p>8 июля 2025</p>
+                  </div>
+                </div>
+                <p class="stars" aria-label="Оценка 5 из 5">★★★★★</p>
+                <p>
+                  Искренне выражаю благодарность Шамаевой Наталье за проделанную работу в покупке недвижимости. Отмечу
+                  высокий профессионализм, вежливость, оперативность в каждом шаге, грамотные пояснения по каждому
+                  вопросу и чуткий подход к клиенту. Буду рекомендовать знакомым!
+                </p>
+              </article>
+            </div>
+          </div>
+          <div class="review-dots" data-review-dots aria-label="Страницы отзывов"></div>
+        </div>
+      </section>
+
+      <section class="section process" id="process" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Процесс</p>
+            <h2 id="process-title">Как проходит работа</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <span>01</span>
+              <h3>Первичный контакт</h3>
+              <p>Обсуждаем задачу, объект, бюджет, сроки и желаемый формат связи.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <span>02</span>
+              <h3>Анализ ситуации</h3>
+              <p>Смотрим документы, рынок, возможные риски и составляем понятный план действий.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <span>03</span>
+              <h3>Подбор или продажа</h3>
+              <p>Готовим объект, ищем варианты, проводим показы, переговоры и предварительные согласования.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <span>04</span>
+              <h3>Подготовка сделки</h3>
+              <p>Собираем документы, согласуем договор, банк, нотариуса, МФЦ и безопасный порядок расчётов.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <span>05</span>
+              <h3>Результат</h3>
+              <p>Выходим на регистрацию, контролируем финальные действия и передаём ключи или деньги.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <div class="container faq__grid">
+          <div class="section-head section-head--sticky reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Частые вопросы</h2>
+            <p>Коротко о том, что обычно важно понять до начала работы.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item reveal" open>
+              <summary>Можно обратиться, если объект ещё не выбран?</summary>
+              <p>Да. Наталья поможет определить критерии, проверить варианты и не тратить время на объекты с явными рисками.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Вы работаете со вторичкой и новостройками?</summary>
+              <p>Да. Можно получить сопровождение по покупке или продаже вторичной недвижимости, а также по выбору новостройки.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Поможете с ипотекой?</summary>
+              <p>Да. Сопровождение включает консультацию по ипотечному маршруту, подготовку документов и взаимодействие с банком.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Что входит в юридическую проверку?</summary>
+              <p>Проверяются документы на объект, собственники, ограничения, основания права и условия будущего договора.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Можно ли просто задать вопрос перед сделкой?</summary>
+              <p>Да. Оставьте заявку или напишите в удобный мессенджер, Наталья подскажет, как безопаснее двигаться дальше.</p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Сколько длится сопровождение?</summary>
+              <p>Срок зависит от задачи, объекта, банка и готовности документов. После первой консультации можно оценить реалистичный график.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+        <div class="container contacts__grid">
+          <div class="contact-panel reveal">
+            <p class="eyebrow">Связаться</p>
+            <h2 id="contacts-title">Расскажите о вашей задаче</h2>
+            <p>
+              Напишите, что планируете: купить, продать, проверить объект или оформить ипотеку. Наталья ответит и
+              предложит ближайший понятный шаг.
+            </p>
+
+            <div class="messengers" aria-label="Быстрые способы связи">
+              <a href="tel:+79000000000" aria-label="Позвонить по номеру +7 900 000-00-00">
+                <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+                +7 900 000-00-00
+              </a>
+              <a href="https://t.me/natalya_shamaeva" target="_blank" rel="noopener">Telegram</a>
+              <a href="https://max.ru/natalya_shamaeva" target="_blank" rel="noopener">MAX</a>
+              <a href="https://vk.com/natalya.shamaeva" target="_blank" rel="noopener">VKontakte</a>
+              <a href="https://wa.me/79000000000" target="_blank" rel="noopener">WhatsApp</a>
+              <a href="mailto:hello@natalya-shamaeva.ru">
+                <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                Email
+              </a>
+            </div>
+
+            <a class="button button--secondary contact-save" href="#" download="natalya-shamaeva.vcf" data-vcard>
+              <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>
+              Сохранить контакт в телефон
+            </a>
+          </div>
+
+          <form class="contact-form reveal" data-contact-form>
+            <label>
+              <span>Ваше имя</span>
+              <input type="text" name="name" autocomplete="name" required placeholder="Например, Анна" />
+            </label>
+            <label>
+              <span>Телефон или email</span>
+              <input type="text" name="contact" autocomplete="email tel" required placeholder="+7 ... или email" />
+            </label>
+            <label>
+              <span>Сообщение</span>
+              <textarea name="message" rows="5" required placeholder="Коротко опишите задачу"></textarea>
+            </label>
+            <button class="button" type="submit">
+              <svg class="icon" aria-hidden="true"><use href="#icon-send"></use></svg>
+              Отправить заявку
+            </button>
+            <p class="form-note" data-form-status>
+              Нажимая кнопку, вы отправляете данные через почтовый клиент. Данные нужны только для ответа по вашему запросу.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span data-year></span> Шамаева Наталья. Риэлторские услуги.</p>
+        <nav aria-label="Навигация в подвале">
+          <a href="#services">Услуги</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
