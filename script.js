@@ -244,31 +244,53 @@ document.addEventListener("DOMContentLoaded", () => {
     control.addEventListener("click", downloadVCard);
   });
 
-  const contactForm = document.querySelector("[data-contact-form]");
-  const formStatus = document.querySelector("[data-form-status]");
+  const floatingCta = document.querySelector("[data-floating-cta]");
+  const contactsSection = document.querySelector("#contacts");
 
-  contactForm?.addEventListener("submit", (event) => {
-    event.preventDefault();
+  if (floatingCta && contactsSection) {
+    const mobileQuery = window.matchMedia("(max-width: 760px)");
+    let scrollTimer = 0;
 
-    if (!contactForm.checkValidity()) {
-      contactForm.reportValidity();
-      return;
+    const isContactsSectionVisible = () => {
+      const rect = contactsSection.getBoundingClientRect();
+      return rect.top < window.innerHeight - 80 && rect.bottom > 120;
+    };
+
+    const setFloatingCtaState = (isScrolling = false) => {
+      const shouldShow =
+        mobileQuery.matches &&
+        window.scrollY > 280 &&
+        !isScrolling &&
+        location.hash !== "#contacts" &&
+        !isContactsSectionVisible() &&
+        !document.body.classList.contains("nav-open");
+
+      floatingCta.classList.toggle("is-visible", shouldShow);
+    };
+
+    const handleFloatingScroll = () => {
+      window.clearTimeout(scrollTimer);
+      setFloatingCtaState(true);
+      scrollTimer = window.setTimeout(() => setFloatingCtaState(false), 420);
+    };
+
+    window.addEventListener("scroll", handleFloatingScroll, { passive: true });
+    window.addEventListener("resize", () => setFloatingCtaState(false));
+    window.addEventListener("hashchange", () => setFloatingCtaState(false));
+    floatingCta.addEventListener("click", () => floatingCta.classList.remove("is-visible"));
+    document.querySelectorAll("a[href='#contacts']").forEach((link) => {
+      link.addEventListener("click", () => floatingCta.classList.remove("is-visible"));
+    });
+    navToggle?.addEventListener("click", () => window.setTimeout(() => setFloatingCtaState(false), 0));
+
+    if (typeof mobileQuery.addEventListener === "function") {
+      mobileQuery.addEventListener("change", () => setFloatingCtaState(false));
+    } else {
+      mobileQuery.addListener(() => setFloatingCtaState(false));
     }
 
-    const formData = new FormData(contactForm);
-    const name = formData.get("name");
-    const contact = formData.get("contact");
-    const message = formData.get("message");
-    const subject = encodeURIComponent("Заявка с сайта Шамаевой Натальи");
-    const body = encodeURIComponent(`Имя: ${name}\nКонтакт: ${contact}\n\nСообщение:\n${message}`);
-
-    if (formStatus) {
-      formStatus.textContent = "Откроется почтовый клиент с готовым письмом. Если он не открылся, напишите в любой мессенджер выше — я отвечу там.";
-    }
-
-    window.location.href = `mailto:${CONTACT.email}?subject=${subject}&body=${body}`;
-    contactForm.reset();
-  });
+    setFloatingCtaState(false);
+  }
 
   document.querySelectorAll("[data-year]").forEach((item) => {
     item.textContent = String(new Date().getFullYear());

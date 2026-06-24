@@ -124,7 +124,7 @@
         <div class="header__actions">
           <a class="header__phone" href="tel:+79204091422" aria-label="Позвонить по номеру +7 920 409-14-22">
             <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
-            <span>Позвонить</span>
+            <span>+7 920 409-14-22</span>
           </a>
           <a class="button button--small" href="#contacts">Связаться</a>
         </div>
@@ -147,6 +147,16 @@
               Я сопровождаю сделки с домами, квартирами, участками, вторичкой и новостройками.
               Проверяю документы, веду переговоры и помогаю пройти путь от первого звонка до передачи ключей.
             </p>
+            <div class="quick-contact quick-contact--desktop" aria-label="Быстрые контакты">
+              <a href="tel:+79204091422">
+                <span>Телефон</span>
+                <strong>+7 920 409-14-22</strong>
+              </a>
+              <a href="mailto:schamaeva.nat@yandex.ru">
+                <span>Почта</span>
+                <strong>schamaeva.nat@yandex.ru</strong>
+              </a>
+            </div>
             <div class="hero__actions">
               <a class="button" href="#contacts">
                 Получить консультацию
@@ -171,6 +181,17 @@
               <strong>от подбора до регистрации права</strong>
             </figcaption>
           </figure>
+
+          <div class="quick-contact quick-contact--mobile reveal" aria-label="Быстрые контакты специалиста">
+            <a href="tel:+79204091422">
+              <span>Телефон</span>
+              <strong>+7 920 409-14-22</strong>
+            </a>
+            <a href="mailto:schamaeva.nat@yandex.ru">
+              <span>Почта</span>
+              <strong>schamaeva.nat@yandex.ru</strong>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -511,8 +532,8 @@
                 <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
                 +7 920 409-14-22
               </a>
-              <a href="https://t.me/natalya_shamaeva" target="_blank" rel="noopener">Telegram</a>
-              <a href="https://max.ru/natalya_shamaeva" target="_blank" rel="noopener">MAX</a>
+              <a href="https://t.me/shamaeva_natalya" target="_blank" rel="noopener">Telegram</a>
+              <a href="https://max.ru/+79204091422" target="_blank" rel="noopener">MAX</a>
               <a href="https://vk.com/shamaevanatalia" target="_blank" rel="noopener">VKontakte</a>
               <a href="mailto:schamaeva.nat@yandex.ru">
                 <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
@@ -525,31 +546,14 @@
               Сохранить контакт в телефон
             </a>
           </div>
-
-          <form class="contact-form reveal" data-contact-form>
-            <label>
-              <span>Ваше имя</span>
-              <input type="text" name="name" autocomplete="name" required placeholder="Например, Анна" />
-            </label>
-            <label>
-              <span>Телефон или email</span>
-              <input type="text" name="contact" autocomplete="email tel" required placeholder="+7 ... или email" />
-            </label>
-            <label>
-              <span>Сообщение</span>
-              <textarea name="message" rows="5" required placeholder="Коротко опишите задачу"></textarea>
-            </label>
-            <button class="button" type="submit">
-              <svg class="icon" aria-hidden="true"><use href="#icon-send"></use></svg>
-              Отправить заявку
-            </button>
-            <p class="form-note" data-form-status>
-              После нажатия откроется почтовый клиент с готовым письмом. Я использую данные только для ответа по вашему запросу.
-            </p>
-          </form>
         </div>
       </section>
     </main>
+
+    <a class="floating-cta" href="#contacts" data-floating-cta aria-label="Перейти к контактам">
+      Получить консультацию
+      <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+    </a>
 
     <footer class="footer">
       <div class="container footer__inner">
