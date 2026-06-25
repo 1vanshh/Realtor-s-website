@@ -249,18 +249,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (floatingCta && contactsSection) {
     const mobileQuery = window.matchMedia("(max-width: 760px)");
-    let scrollTimer = 0;
 
     const isContactsSectionVisible = () => {
       const rect = contactsSection.getBoundingClientRect();
       return rect.top < window.innerHeight - 80 && rect.bottom > 120;
     };
 
-    const setFloatingCtaState = (isScrolling = false) => {
+    const setFloatingCtaState = () => {
       const shouldShow =
         mobileQuery.matches &&
-        window.scrollY > 280 &&
-        !isScrolling &&
         location.hash !== "#contacts" &&
         !isContactsSectionVisible() &&
         !document.body.classList.contains("nav-open");
@@ -268,28 +265,22 @@ document.addEventListener("DOMContentLoaded", () => {
       floatingCta.classList.toggle("is-visible", shouldShow);
     };
 
-    const handleFloatingScroll = () => {
-      window.clearTimeout(scrollTimer);
-      setFloatingCtaState(true);
-      scrollTimer = window.setTimeout(() => setFloatingCtaState(false), 420);
-    };
-
-    window.addEventListener("scroll", handleFloatingScroll, { passive: true });
-    window.addEventListener("resize", () => setFloatingCtaState(false));
-    window.addEventListener("hashchange", () => setFloatingCtaState(false));
+    window.addEventListener("scroll", setFloatingCtaState, { passive: true });
+    window.addEventListener("resize", setFloatingCtaState);
+    window.addEventListener("hashchange", setFloatingCtaState);
     floatingCta.addEventListener("click", () => floatingCta.classList.remove("is-visible"));
     document.querySelectorAll("a[href='#contacts']").forEach((link) => {
       link.addEventListener("click", () => floatingCta.classList.remove("is-visible"));
     });
-    navToggle?.addEventListener("click", () => window.setTimeout(() => setFloatingCtaState(false), 0));
+    navToggle?.addEventListener("click", () => window.setTimeout(setFloatingCtaState, 0));
 
     if (typeof mobileQuery.addEventListener === "function") {
-      mobileQuery.addEventListener("change", () => setFloatingCtaState(false));
+      mobileQuery.addEventListener("change", setFloatingCtaState);
     } else {
-      mobileQuery.addListener(() => setFloatingCtaState(false));
+      mobileQuery.addListener(setFloatingCtaState);
     }
 
-    setFloatingCtaState(false);
+    setFloatingCtaState();
   }
 
   document.querySelectorAll("[data-year]").forEach((item) => {
