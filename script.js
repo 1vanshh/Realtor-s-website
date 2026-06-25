@@ -249,6 +249,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (floatingCta && contactsSection) {
     const mobileQuery = window.matchMedia("(max-width: 760px)");
+    let isNavigatingToContacts = false;
 
     const isContactsSectionVisible = () => {
       const rect = contactsSection.getBoundingClientRect();
@@ -256,21 +257,35 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const setFloatingCtaState = () => {
+      const contactsVisible = isContactsSectionVisible();
+      if (contactsVisible) {
+        isNavigatingToContacts = false;
+      }
+
       const shouldShow =
         mobileQuery.matches &&
-        location.hash !== "#contacts" &&
-        !isContactsSectionVisible() &&
+        !contactsVisible &&
+        !isNavigatingToContacts &&
         !document.body.classList.contains("nav-open");
 
       floatingCta.classList.toggle("is-visible", shouldShow);
     };
 
     window.addEventListener("scroll", setFloatingCtaState, { passive: true });
+    window.addEventListener("load", setFloatingCtaState);
     window.addEventListener("resize", setFloatingCtaState);
     window.addEventListener("hashchange", setFloatingCtaState);
     floatingCta.addEventListener("click", () => floatingCta.classList.remove("is-visible"));
     document.querySelectorAll("a[href='#contacts']").forEach((link) => {
-      link.addEventListener("click", () => floatingCta.classList.remove("is-visible"));
+      link.addEventListener("click", () => {
+        isNavigatingToContacts = true;
+        floatingCta.classList.remove("is-visible");
+        window.setTimeout(setFloatingCtaState, 0);
+        window.setTimeout(() => {
+          isNavigatingToContacts = false;
+          setFloatingCtaState();
+        }, 1600);
+      });
     });
     navToggle?.addEventListener("click", () => window.setTimeout(setFloatingCtaState, 0));
 
